@@ -1,0 +1,62 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>csh_code_review_debug_demo</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="AbstractClassesDemo.cs" />
+    <Compile Remove="AbstractClassesDemo2.cs" />
+    <Compile Remove="AnonymousTypesDemo.cs" />
+    <Compile Remove="ArraysDemo.cs" />
+    <Compile Remove="AsyncAwaitDemo.cs" />
+    <Compile Remove="AttributesDemo.cs" />
+    <Compile Remove="CallStackDemo.cs" />
+    <Compile Remove="ClassesObjectsDemo.cs" />
+    <Compile Remove="ControlFlowDemo.cs" />
+    <Compile Remove="CsharpBasicsDemo.cs" />
+    <Compile Remove="CustomCollectionsDemo.cs" />
+    <Compile Remove="DebuggingDemo.cs" />
+    <Compile Remove="DelegatesDemo.cs" />
+    <Compile Remove="DictionariesDemo.cs" />
+    <Compile Remove="EncapsulationDemo.cs" />
+    <Compile Remove="EventsDemo.cs" />
+    <Compile Remove="ExceptionsDemo.cs" />
+    <Compile Remove="ExtensionMethodsDemo.cs" />
+    <Compile Remove="FileIODemo.cs" />
+    <Compile Remove="GarbageCollectionDemo.cs" />
+    <Compile Remove="GenericsDemo.cs" />
+    <Compile Remove="GenericsDemo2.cs" />
+    <Compile Remove="HashSetDemo.cs" />
+    <Compile Remove="IndexersDemo.cs" />
+    <Compile Remove="InheritanceDemo.cs" />
+    <Compile Remove="InterfacesDemo.cs" />
+    <Compile Remove="LambdasDemo.cs" />
+    <Compile Remove="LinqAdvancedDemo.cs" />
+    <Compile Remove="LinqBasicsDemo.cs" />
+    <Compile Remove="LinqPerformanceDemo.cs" />
+    <Compile Remove="ListsDemo.cs" />
+    <Compile Remove="LoopsDemo.cs" />
+    <Compile Remove="MemoryLeaksDemo.cs" />
+    <Compile Remove="MethodsDemo.cs" />
+    <Compile Remove="NullHandlingDemo.cs" />
+    <Compile Remove="OperatorOverloadingDemo.cs" />
+    <Compile Remove="ParallelDemo.cs" />
+    <Compile Remove="PatternMatchingDemo.cs" />
+    <Compile Remove="PerformancePitfallsDemo.cs" />
+    <Compile Remove="PolymorphismDemo.cs" />
+    <Compile Remove="ReflectionDemo.cs" />
+    <Compile Remove="RegexDemo.cs" />
+    <Compile Remove="SerializationDemo.cs" />
+    <Compile Remove="StackQueueDemo.cs" />
+    <Compile Remove="StreamsDemo.cs" />
+    <Compile Remove="StringsDemo.cs" />
+    <Compile Remove="TasksDemo.cs" />
+    <Compile Remove="ValueVsReferenceDemo.cs" />
+  </ItemGroup>
+
+</Project>
